@@ -1,0 +1,196 @@
+body {
+  background-color:#0B132B;
+}
+nav{
+  background-color:#1C2541;
+  border-radius: clamp(12px, 2vw, 24px);
+  min-height:20vh;
+  margin-right:clamp(0.6rem, 4vw, 0.2rem);
+  margin-left:clamp(0.6rem, 4vw, 0.2rem);
+  margin-top:clamp(1.3rem, 4vw, 1.8rem);
+  display:flex;
+  align-items:center;
+}
+.app_name{
+  font-size:3.5rem;
+  font-weight:bold;
+  margin-bottom:clamp(0.8rem, 4vw, 2.5rem);
+  font-family: "Playfair Display", Georgia, serif;
+  color:#5BC0BE;
+  opacity:0.6;
+
+}
+#date{
+  font-size:1.4rem;
+  font-weight:50;
+  font-family: Arial, Helvetica, Verdana, sans-serif;
+  color:white;
+  opacity:0.6;
+  margin-left:0.8rem;
+}
+
+
+
+.logo{
+  display:flex;
+  flex-direction : row;
+  gap:2rem;
+  justify-content:end;
+  align-items:start;
+  background-color:#0B132B;
+
+}
+.main_navbar_div{
+  margin-left:2rem;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items: flex-start;
+  gap:1rem;
+  height: 15vh;
+}
+.annonce_seance{
+  color:white;
+  font-size:1rem;
+  opacity:0.6;
+}
+.muscle_day{
+  font-size:1.5rem;
+  color:white;
+  opacity:0.6;
+}
+.exercises_amount{
+  color:white;
+  opacity:0.6
+}
+.settings_svg{
+  background-color:#0B132B;
+  border:none;
+  color:white;
+  opacity:0.6;
+}
+.settings_svg :hover{
+  cursor:pointer;
+  border:10px black;
+  background-color:#697565;
+  height:2.1rem;
+  width:2.1rem;
+  border-radius: clamp(12px, 2vw, 24px);
+}
+.profile{
+    background-color:#0B132B;
+  border:none;
+  color:white;
+  opacity:0.6;
+}
+.profile :hover{
+  cursor:pointer;
+  border:10px black;
+  background-color:#697565;
+  height:2.1rem;
+  width:2.1rem;
+  border-radius: clamp(12px, 2vw, 24px);
+}
+.training_svg{
+  background-color:#1C2541;
+  border-radius: clamp(4px, 2vw, 10px);
+  padding:1.2rem;
+  text-decoration:none;
+  color:white;
+  opacity:0.4;
+  border:0.2rem solid black;
+}
+.training_svg:hover{
+  cursor:pointer;
+  background-color:#1C2541;
+  border:2rem black;
+  transform: translateY(6px);
+  box-shadow: 0 0 0 #46a302;
+  
+
+}
+.training_svg:active {
+  /* Moves the button down and removes the bottom lip */
+  transform: translateY(6px);
+  box-shadow: 0 0 0 #46a302;
+  cursor:grab;
+}
+.apps{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  place-items:center;
+  gap:8rem;
+  margin-top:2rem;
+}
+.register{
+  list-style: none;
+  position:absolute;
+  color:white;
+  opacity:0.6;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+  gap:2rem;
+  margin-top:4.5rem;
+  font-size:1.8rem;
+  background-color:white;
+  opacity:0.6;
+  min-height:6rem;
+  margin-right:3rem;
+  padding-right:2rem;
+  border-radius:clamp(3px, 6vh, 6px);
+  display:none;
+}
+.login{
+  
+  color:black;
+  opacity:0.6;
+  text-decoration:none;
+  padding:0.3rem;
+  border-radius:clamp(2px, 5vw, 6px);
+  border: black solid 0.02rem;
+}
+.signup{
+  text-decoration:none;
+  color:black;
+  opacity:0.6;
+  padding:0.3rem;
+  border-radius:clamp(2px, 3vw, 6px);
+  border: black solid 0.02rem;
+}
+.signup .login:hover{
+  cursor:pointer;
+  transform:translateY(6px);
+  box-shadow: 0 0 0 #46a302;
+}
+.music_logo{
+  color:red;
+}
+footer div{
+  display:flex;
+  flex-direction:row;
+  margin-top:18vh;
+  gap:3vh;
+}
+.now_playing{
+  display:flex;
+  justify-content:center;
+}
+h5{
+  position:absolute;
+  align-items:center;
+}
+
+.controls{
+  margin-left:150vh;
+}
+.music_app{
+  color:rgb(205, 19, 19);
+}
+.timer_app{
+  color:#88e347
+}
+.pr_app{
+  color:rgb(142, 3, 192);
+}

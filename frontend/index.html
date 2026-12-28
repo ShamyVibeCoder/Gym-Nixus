@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GYM Nixus</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="/assets/images/gym-nixus-favicon.ico"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/assets/images/gym-nixus-favicon-32.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="192x192"
+      href="/assets/images/gym-nixus-icon-192.png"
+    />
+  </head>
+  <body>
+    <div class="top">
+      <div class="app_name">Gym Nixus</div>
+      <div id="date"></div>
+      <div class="logo">
+        <button class="settings_svg">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="2em"
+            height="2em"
+            viewBox="0 0 24 24"
+          >
+            <title>settings</title>
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+            >
+              <path
+                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 0 0-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 0 0-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 0 0-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 0 0-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 0 0 1.066-2.573c-.94-1.543.826-3.31 2.37-2.37c1 .608 2.296.07 2.572-1.065"
+              />
+              <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0-6 0" />
+            </g>
+          </svg>
+        </button>
+        <button class="profile" id="profile">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="2em"
+            height="2em"
+            viewBox="0 0 24 24"
+          >
+            <title>user</title>
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M7.25 7.5q0-1.968 1.391-3.359T12 2.75t3.359 1.391T16.75 7.5t-1.391 3.359T12 12.25t-3.359-1.391T7.25 7.5m-1.315 7.888Q3.25 17.17 3.25 20q0 1.75 1.75 1.75h14q1.75 0 1.75-1.75q0-2.83-2.685-4.612Q15.598 13.75 12 13.75t-6.065 1.638"
+            />
+          </svg>
+        </button>
+        <ul class="register" id="register">
+          <li><a class="login" href="login.html">Login</a></li>
+          <li><a class="signup" href="signup.html">Sign up</a></li>
+        </ul>
+      </div>
+    </div>
+    <nav class="main_navbar">
+      <div class="main_navbar_div">
+        <div class="annonce_seance">Prochaine Seance :</div>
+        <div class="muscle_day">Push Day</div>
+        <div class="exercises_amount">8 exercises</div>
+      </div>
+    </nav>
+    <div class="apps">
+      <a href="training.html" class="training_svg"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="3rem"
+          height="3em"
+          viewBox="0 0 48 48"
+        >
+          <title>dumbell-remix</title>
+          <path
+            fill="currentColor"
+            fill-rule="evenodd"
+            d="M10.893 13.776c-.015.03-.064.14-.07.394a410 410 0 0 0-.096 10.357c.004 4.486.054 7.52.096 9.303c.006.253.055.364.07.394c.012.024.023.04.06.066c.117.08.448.21 1.115.21c.666 0 .997-.13 1.113-.21a.15.15 0 0 0 .06-.066c.016-.03.065-.14.07-.394c.045-1.852.097-5.053.097-9.83s-.052-7.978-.096-9.83c-.006-.253-.055-.364-.07-.394a.15.15 0 0 0-.06-.066c-.117-.08-.448-.21-1.114-.21s-.998.13-1.114.21a.15.15 0 0 0-.061.066M6.816 33.554l.008.372c.038 1.56.682 2.849 1.866 3.661c1.066.732 2.333.913 3.378.913s2.311-.181 3.377-.913c1.184-.812 1.828-2.1 1.865-3.662c.028-1.162.059-2.835.079-5.073a1263 1263 0 0 0 13.223-.01c.02 2.243.05 3.92.078 5.084c.037 1.56.682 2.849 1.865 3.661c1.066.732 2.333.913 3.378.913s2.311-.181 3.377-.913c1.184-.812 1.828-2.1 1.866-3.662l.008-.371q.472.082.953.082c1.215 0 2.418-.388 3.343-1.24c.939-.866 1.436-2.069 1.467-3.387c.029-1.185.054-2.836.054-5.01c0-2.172-.025-3.824-.054-5.009c-.032-1.318-.528-2.52-1.467-3.387c-.925-.852-2.128-1.24-3.343-1.24q-.482 0-.953.082l-.008-.37c-.038-1.561-.682-2.85-1.866-3.662c-1.066-.732-2.333-.913-3.377-.913c-1.045 0-2.312.181-3.378.913c-1.183.812-1.828 2.1-1.865 3.661a337 337 0 0 0-.078 5.085a1194 1194 0 0 0-13.224-.01a328 328 0 0 0-.078-5.075c-.037-1.56-.681-2.849-1.865-3.661c-1.066-.732-2.333-.913-3.378-.913s-2.311.181-3.377.913c-1.184.812-1.828 2.1-1.866 3.661l-.008.371a5.5 5.5 0 0 0-.952-.082c-1.216 0-2.418.388-3.343 1.24c-.94.866-1.436 2.07-1.468 3.387A209 209 0 0 0 1 24c0 2.173.025 3.824.053 5.009c.032 1.318.529 2.521 1.468 3.387c.925.852 2.127 1.24 3.343 1.24q.481 0 .952-.082m-.09-10.08v1.051a199 199 0 0 1-.05 4.387c-.01.355-.123.49-.18.543c-.074.067-.256.181-.632.181c-.377 0-.56-.114-.632-.181c-.058-.054-.171-.188-.18-.543C5.024 27.762 5 26.142 5 24s.024-3.762.052-4.913c.009-.354.122-.489.18-.543c.073-.067.255-.18.632-.18c.376 0 .558.113.631.18c.058.054.172.189.18.543c.026 1.055.048 2.503.052 4.388M41.275 24v.26c.001 2.014.025 3.548.052 4.652c.008.355.121.49.18.543c.072.067.255.181.631.181s.559-.114.632-.181c.058-.054.171-.188.18-.543c.027-1.15.052-2.77.052-4.912s-.025-3.762-.052-4.913c-.009-.354-.122-.489-.18-.543c-.073-.067-.256-.18-.632-.18s-.559.113-.631.18c-.059.054-.172.189-.18.543c-.027 1.104-.05 2.638-.052 4.653zm-4.097-9.83c.043 1.818.095 4.936.097 9.569v.522a415 415 0 0 1-.097 9.569c-.006.253-.054.364-.07.394a.16.16 0 0 1-.06.066c-.117.08-.447.21-1.114.21s-.998-.13-1.114-.21a.16.16 0 0 1-.06-.066c-.016-.03-.064-.14-.07-.394a419 419 0 0 1-.097-9.83c0-4.777.052-7.978.097-9.83c.006-.253.054-.364.07-.394a.16.16 0 0 1 .06-.066c.116-.08.447-.21 1.114-.21s.997.13 1.113.21a.16.16 0 0 1 .061.066c.016.03.064.14.07.394"
+            clip-rule="evenodd"
+          /></svg
+      ></a>
+      <a class="training_svg"><svg class="music_app" xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eighth-notes preview-icon"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19"/><circle cx="18" cy="16" r="3"/><circle cx="6" cy="19" r="3"/></svg>
+      </a>
+      <a class="training_svg" href="timer.html" 
+        ><svg class="timer_app" xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-alarm-clock-check preview-icon"><circle cx="12" cy="13" r="8"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M6.38 18.7 4 21"/><path d="M17.64 18.67 20 21"/><path d="m9 13 2 2 4-4"/></svg>
+      </a>
+      <a class="training_svg"
+        ><svg class="pr_app"
+  xmlns="http://www.w3.org/2000/svg"
+  width="50"
+  height="50"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M14 2 L20.5 1.5" />
+  <path d="M14.5 17 L8.5 10.5" />
+  <path d="M20.5 1.5 L14.5 17" />
+  <path d="M20.5 1.5 L23 7" />
+  <path d="M8.5 10.5 L0.5 18.5" />
+</svg>
+      </a>
+    </div>
+    <footer>
+      <div>
+        <div class="music_svg">M</div>
+        <div class="now_playing">Joue en ce moment <h5>Playlist de Raf</h5></div>
+        <div class="controls">
+          <button>Previous</button>
+          <button>Play</button>
+          <button>Next</button>
+        </div>
+        
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
